@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-01T16:15:03.050319",
+  "last_updated": "2026-12-02T04:01:09.046009",
   "strategy_version": "V9F",
-  "net_liquidation": 8936.47,
+  "net_liquidation": 8934.66,
   "currency": "CAD",
-  "fx_usd_to_base": 1.4279774305470925,
+  "fx_usd_to_base": 1.426197219141857,
   "pnl_currency": "USD",
   "current_position": {
     "has_position": false,
@@ -11579,12 +11579,12 @@
     "avg_win": 24.93430883280757,
     "avg_loss": -37.63042938596491,
     "profit_factor": 0.9212607648539007,
-    "pnl_as_pct_equity": -9.743177093179932,
-    "starting_equity": 9901.16,
+    "pnl_as_pct_equity": -9.733992381802945,
+    "starting_equity": 9898.14,
     "best_trade": 200.1474,
     "worst_trade": -362.8864,
     "max_drawdown": -1266.2188,
-    "max_drawdown_pct": -16.864787187311528,
+    "max_drawdown_pct": -16.850104220162475,
     "sharpe_ratio": -0.6399757717158108,
     "regime_breakdown": {
       "low": {
