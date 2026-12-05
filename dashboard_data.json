@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-04T11:30:02.809140",
+  "last_updated": "2026-12-04T19:40:02.756740",
   "strategy_version": "V9F",
-  "net_liquidation": 8787.21,
+  "net_liquidation": 8784.36,
   "currency": "CAD",
-  "fx_usd_to_base": 1.42172004668744,
+  "fx_usd_to_base": 1.4232453059695127,
   "pnl_currency": "USD",
   "current_position": {
-    "has_position": false,
-    "direction": null,
-    "entry_type": null,
-    "entry_price": null,
-    "entry_time": null,
-    "position_size": 0,
-    "entry_regime": null,
-    "entry_target": null,
-    "entry_atr_pct": null
+    "has_position": true,
+    "direction": "LONG",
+    "entry_type": "long1",
+    "entry_price": 134.03,
+    "entry_time": "2026-12-04T19:40:02.735718-05:00",
+    "position_size": 45,
+    "entry_regime": "mid",
+    "entry_target": 0.394,
+    "entry_atr_pct": 0.2305626025966255
   },
   "recent_trades": [
     {
@@ -11768,12 +11768,12 @@
     "avg_win": 24.668107098765432,
     "avg_loss": -38.14499565217391,
     "profit_factor": 0.9109938177542007,
-    "pnl_as_pct_equity": -11.217040280741085,
-    "starting_equity": 9897.41,
+    "pnl_as_pct_equity": -11.230956696384673,
+    "starting_equity": 9895.75,
     "best_trade": 200.1474,
     "worst_trade": -362.8864,
     "max_drawdown": -1363.3562,
-    "max_drawdown_pct": -18.091385648682234,
+    "max_drawdown_pct": -18.112118053124444,
     "sharpe_ratio": -0.7423444027050105,
     "regime_breakdown": {
       "low": {
