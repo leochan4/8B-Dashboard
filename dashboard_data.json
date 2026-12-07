@@ -1,22 +1,43 @@
 {
-  "last_updated": "2026-12-07T04:01:11.194101",
+  "last_updated": "2026-12-07T04:01:18.685586",
   "strategy_version": "V9F",
-  "net_liquidation": 8976.91,
+  "net_liquidation": 8961.95,
   "currency": "CAD",
-  "fx_usd_to_base": 1.4203398135476684,
+  "fx_usd_to_base": 1.4203136589300067,
   "pnl_currency": "USD",
   "current_position": {
-    "has_position": true,
-    "direction": "LONG",
-    "entry_type": "long1",
-    "entry_price": 134.03,
-    "entry_time": "2026-12-04T19:40:02.735718-05:00",
-    "position_size": 45,
-    "entry_regime": "mid",
-    "entry_target": 0.394,
-    "entry_atr_pct": 0.2305626025966255
+    "has_position": false,
+    "direction": null,
+    "entry_type": null,
+    "entry_price": null,
+    "entry_time": null,
+    "position_size": 0,
+    "entry_regime": null,
+    "entry_target": null,
+    "entry_atr_pct": null
   },
   "recent_trades": [
+    {
+      "trade_id": 555,
+      "symbol": "NVDA",
+      "direction": "LONG",
+      "entry_type": "long1",
+      "exit_type": "TP",
+      "entry_date": "2026-12-04",
+      "entry_time": "19:40:02",
+      "exit_date": "2026-12-07",
+      "exit_time": "04:01:18",
+      "entry_price": 134.03,
+      "exit_price": 136.7907,
+      "quantity": 45,
+      "gross_pnl": 124.23,
+      "commissions": 2.1271,
+      "net_pnl": 122.1029,
+      "hold_duration": "2 days, 8:21:15.928298",
+      "regime": "mid",
+      "target_used_pct": 0.394,
+      "atr_at_entry_pct": 0.230563
+    },
     {
       "trade_id": 554,
       "symbol": "NVDA",
@@ -100,27 +121,6 @@
       "regime": "high",
       "target_used_pct": 0.14,
       "atr_at_entry_pct": 0.381868
-    },
-    {
-      "trade_id": 550,
-      "symbol": "NVDA",
-      "direction": "LONG",
-      "entry_type": "long1",
-      "exit_type": "TP",
-      "entry_date": "2026-12-03",
-      "entry_time": "08:20:03",
-      "exit_date": "2026-12-03",
-      "exit_time": "08:30:03",
-      "entry_price": 147.16,
-      "exit_price": 147.35,
-      "quantity": 42,
-      "gross_pnl": 7.98,
-      "commissions": 2.1277,
-      "net_pnl": 5.8523,
-      "hold_duration": "0:10:00.227270",
-      "regime": "high",
-      "target_used_pct": 0.14,
-      "atr_at_entry_pct": 0.791709
     }
   ],
   "trades": [
@@ -11757,24 +11757,45 @@
       "regime": "high",
       "target_used_pct": 0.14,
       "atr_at_entry_pct": 0.480672
+    },
+    {
+      "trade_id": 555,
+      "symbol": "NVDA",
+      "direction": "LONG",
+      "entry_type": "long1",
+      "exit_type": "TP",
+      "entry_date": "2026-12-04",
+      "entry_time": "19:40:02",
+      "exit_date": "2026-12-07",
+      "exit_time": "04:01:18",
+      "entry_price": 134.03,
+      "exit_price": 136.7907,
+      "quantity": 45,
+      "gross_pnl": 124.23,
+      "commissions": 2.1271,
+      "net_pnl": 122.1029,
+      "hold_duration": "2 days, 8:21:15.928298",
+      "regime": "mid",
+      "target_used_pct": 0.394,
+      "atr_at_entry_pct": 0.230563
     }
   ],
   "stats": {
-    "total_trades": 554,
-    "wins": 324,
+    "total_trades": 555,
+    "wins": 325,
     "losses": 230,
-    "win_rate": 58.48375451263538,
-    "total_net_pnl": -780.8823,
-    "avg_win": 24.668107098765432,
+    "win_rate": 58.55855855855856,
+    "total_net_pnl": -658.7794,
+    "avg_win": 24.967906461538462,
     "avg_loss": -38.14499565217391,
-    "profit_factor": 0.9109938177542007,
-    "pnl_as_pct_equity": -10.996580578101668,
-    "starting_equity": 10086.03,
+    "profit_factor": 0.9249112967009518,
+    "pnl_as_pct_equity": -9.45351569881386,
+    "starting_equity": 9897.62,
     "best_trade": 200.1474,
     "worst_trade": -362.8864,
     "max_drawdown": -1363.3562,
-    "max_drawdown_pct": -17.762425254587136,
-    "sharpe_ratio": -0.7423444027050105,
+    "max_drawdown_pct": -18.0744854139541,
+    "sharpe_ratio": -0.5998167101653391,
     "regime_breakdown": {
       "low": {
         "trades": 215,
@@ -11783,10 +11804,10 @@
         "total_pnl": 517.4459
       },
       "mid": {
-        "trades": 190,
-        "wins": 97,
-        "win_rate": 51.05263157894737,
-        "total_pnl": -999.2719000000001
+        "trades": 191,
+        "wins": 98,
+        "win_rate": 51.30890052356021,
+        "total_pnl": -877.1690000000001
       },
       "high": {
         "trades": 149,
@@ -14571,6 +14592,11 @@
       "trade_id": 554,
       "exit_date": "2026-12-04",
       "cumulative_pnl": -780.88
+    },
+    {
+      "trade_id": 555,
+      "exit_date": "2026-12-07",
+      "cumulative_pnl": -658.78
     }
   ]
 }
